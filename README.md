@@ -1,4 +1,8 @@
-<h1 align="center">Hi, I'm Sam 👋</h1>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=435&height=60&lines=I+am+Sam" alt="Typing SVG" />
+  </a>
+</p>
 
 <p align="center">
   <b>A constant learner who loves building creative things.</b><br>
