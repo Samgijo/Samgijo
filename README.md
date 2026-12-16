@@ -12,10 +12,10 @@
 ---
 
 ## 👨‍💻 About Me
-- 🌱 I'm a **constant learner**, always picking up something new
-- 🎨 I enjoy **creative projects** that mix logic with imagination
-- ☁️ I've worked with **cloud platforms** like AWS and Google Cloud
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/sam-gijo?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+-  I'm a **constant learner**, always picking up something new
+-  I enjoy **creative projects** that mix logic with imagination
+-  I've worked with **cloud platforms** like AWS and Google Cloud
+-  Reach me on [LinkedIn](https://www.linkedin.com/in/sam-gijo?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
 ---
 
